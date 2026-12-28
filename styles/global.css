@@ -7,12 +7,26 @@
     src: url(../fonts/Monethe.otf);
 }
 
+.constructdiv{
+
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-content: space-around;
+    align-items: center;
+}
+
+.construction{
+    width: 60%;
+}
+
 html {
     /* background-color: rgb(203, 241, 255); */
     font-family: HeyCFont;
     font-size: 25px;
     /* margin: 0 30px; */
-    cursor: url("../Images/ant.png"), auto;
+    /* cursor: url("../Images/ant.png"), auto; */
 }
 
 body{
@@ -23,8 +37,12 @@ body{
 }
 
 a {
-    text-decoration: none;
-    color: rgb(59, 178, 41);
+    /* text-decoration: none; */
+    color: rgb(0, 0, 0);
+}
+    a :hover {
+    /* text-decoration: none; */
+    color: rgb(17, 0, 255);
 }
 
 
