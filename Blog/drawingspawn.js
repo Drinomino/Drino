@@ -1,3 +1,4 @@
+var sound = document.getElementById("myAudio");
 
 const nextButton = document.getElementById("nextButton");
 nextButton.addEventListener("click", displayRandomImage);
@@ -13,6 +14,12 @@ function getRandomImage() {
 function displayRandomImage() {
   const htmlImage = document.getElementById("randomImage");
   htmlImage.src = getRandomImage();
+  playAudio();
+
 }
+
+function playAudio() { 
+  sound.play(); 
+} 
 
 displayRandomImage();
