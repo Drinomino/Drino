@@ -45,6 +45,14 @@ a {
     color: rgb(17, 0, 255);
 }
 
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
 
 h1 {
 
@@ -59,6 +67,23 @@ h1 {
     align-items: center;
     justify-content: center;
 }
+
+.image-row {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.image-row a {  
+  width: 20%;
+  display: block;
+}
+
+.image-row img {
+  width: 100%;
+}
+   
+
 .project-list {
     display: flex;
     flex-direction: row;
@@ -68,35 +93,39 @@ h1 {
     gap: 20px;
 }
 
-.project-list a {
+    .project-list a {
+        display: block;
+        width: 25%;
+    }
+
+    .project-list img {
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: 0;
+        margin: 0;
+        transition: transform .5s ease-in-out;
+    }
+    .project-list img:hover{
+        transform: scale(110%);
+    }
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+.main-content{
+    
+    
+}
+    .main-content img{
     display: block;
-    width: 25%;
+    margin: auto;
+    width: 55%;
+    padding: 10px;
 }
 
-.project-list img {
-    display: block;
-    width: 100%;
-    height: auto;
-    padding: 0;
-    margin: 0;
-}
-/* .project-list {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: stretch;
-    align-items: flex-start;
-}
-    
-   
-    .project-list img{ 
-    margin: 3px;
-    padding: 0;
-    width: 25%;
-    padding: 20px 20px 20px 20px;
-    margin: 0;
-    } */
+
 
 .projlogo{
      width: 50%;
@@ -107,9 +136,14 @@ h1 {
     transform: scale(110%);
 }
 
-.projicon{
-    width: 10%;
+.menu-splash{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 40%;
 }
+
 .mug{
     width: 20%;
     position:fixed;
