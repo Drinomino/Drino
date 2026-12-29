@@ -7,14 +7,14 @@
     <link rel="icon" type="image/png" href="../Images/jax-head-icon.png">
     <link rel="stylesheet" href="../styles/global.css">
 </head>
-<style>
+<!-- <style>
         body {
             background-image: url("../Images/camp/sky.png");
             background-repeat: no-repeat;
             background-attachment: fixed;
             background-size: 100% 100%;
         }
-    </style>
+    </style> -->
 <body>
     
     <!-- //connecting java script to this html page -->
@@ -22,8 +22,11 @@
   <source src="bonk.mp3" type="audio/mpeg">
     </audio>
 
-    <button type="button" id="nextButton">Show another image</button>
-    <img src="toast.png" id="randomImage" alt="A random photo of Merlin, our black cat">
+    <!-- <button type="button" id="nextButton">Show another image</button> -->
+    <img src="postits-13.png" onmouseover="this.src='postits-12.png'" 
+  onmouseout="this.src='postits-13.png'"  id="nextButton" class="mug">
+
+    <img id="randomImage" alt="A random photo of sticky notes with doodles" class="sticknotes" >
 
    <!-- <a href="../index.html" ><img src="../Images/camp/back-sign.png" class="back-butt" alt="back button"></a> -->
   

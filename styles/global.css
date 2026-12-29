@@ -72,8 +72,14 @@ h1 {
 .projicon{
     width: 10%;
 }
-.snow-back{
-    width: 10%;
+.mug{
+    width: 20%;
+    position:fixed;
+    bottom:2px;
+    right: 2%;
+}
+.sticknotes{
+    width: 15%;
     position:fixed;
     bottom:2px;
     left: 2%;
