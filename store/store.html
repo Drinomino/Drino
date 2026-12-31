@@ -51,17 +51,15 @@
           <template>
             <div shopify-attr--disabled="!product.availableForSale" class="product-card">
               <div class="product-card__image-container">
-                <button
+                <!-- <button
                   shopify-attr--disabled="!product.availableForSale"
                   class="product-card__hover-button"
                   onclick="getElementById('cart').addLine(event).showModal();"
                 >
                   <span class="product-card__hover-button__button__text">Quick Add</span>
-                </button>
+                </button> -->
                 <a
-                  shopify-attr--disabled="!product.availableForSale"
-                  class="product__link"
-                  onclick="getElementById('product-modal').showModal(); getElementById('product-modal-context').update(event);"
+                  href=""
                   ><shopify-media
                     max-images="1"
                     width="320"
@@ -106,7 +104,7 @@
   <!-- The handle of this context is automatically set when the dialog is opened -->
   <shopify-context id="product-modal-context" type="product" wait-for-update>
     <template>
-      <div class="product-modal__container">
+      <!-- <div class="product-modal__container">
         <div class="product-modal__close-container">
           <button class="product-modal__close" onclick="getElementById('product-modal').close();">&#10005;</button>
         </div>
@@ -114,7 +112,7 @@
           <div class="product-modal__layout">
             <div class="product-modal__media">
               <shopify-media max-images="1" width="400" height="500" query="product.selectedOrFirstAvailableVariant.image"></shopify-media>
-            </div>
+            </div> -->
             <div class="product-modal__details">
               <div class="product-modal__header">
                 <div>
