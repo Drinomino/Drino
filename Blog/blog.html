@@ -7,15 +7,18 @@
     <link rel="icon" type="image/png" href="../Images/jax-head-icon.png">
     <link rel="stylesheet" href="../styles/global.css">
 </head>
-<!-- <style>
-        body {
-            background-image: url("../Images/camp/sky.png");
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            background-size: 100% 100%;
-        }
-    </style> -->
+
+    <img src="../Images/ladyland/menu-butt.png" class="menu-butt" onclick="toggleMenu()">
+
 <body>
+    <div class="menu" id="sidebarMenu">
+        <div class="buttbox">
+        <a href="blog.html"><img src="../Images/ladyland/blog-butt.png"></a>
+       <a href="../store/store.html"><img src="../Images/ladyland/shop-butt.png"></a>
+       <a href="../projects/projects.html"><img src="../Images/ladyland/project-butt.png"></a>
+        </div>
+        <img src="../Images/ladyland/menu.png" alt="blue menu holder with cartoon characters" class="backbox">
+    </div>
     
     <!-- //connecting java script to this html page -->
     <audio id="myAudio">
@@ -108,6 +111,8 @@
 
 
 </main>
+
+    <script src="../js/hamburger.js"></script>
 
 </body>
 </html>

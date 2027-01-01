@@ -8,11 +8,15 @@
     <title>Drinomino</title>
 </head>
 
-    <div class="image-row">
+    <!-- <div class="image-row">
         <a href="../Blog/blog.html"><img src="../Images/ladyland/blog-butt.png"></a>
        <a href="https://drinomino.myshopify.com/"><img src="../Images/ladyland/shop-butt.png"></a>
        <a href="projects.html"><img src="../Images/ladyland/project-butt.png"></a>
-    </div>
+    </div> -->
+
+    
+
+    <img src="../Images/ladyland/menu-butt.png" class="menu-butt" onclick="toggleMenu()">
 
         <!-- <img src="../Images/ladyland/menu-splash.png" class="menu-splash"> -->
     <!-- <style>
@@ -24,7 +28,15 @@
         }
     </style> -->
 <body>
-    
+
+    <div class="menu" id="sidebarMenu">
+        <div class="buttbox">
+        <a href="../Blog/blog.html"><img src="../Images/ladyland/blog-butt.png"></a>
+       <a href="../store/store.html"><img src="../Images/ladyland/shop-butt.png"></a>
+       <a href="projects.html"><img src="../Images/ladyland/project-butt.png"></a>
+        </div>
+        <img src="../Images/ladyland/menu.png" alt="blue menu holder with cartoon characters" class="backbox">
+    </div>
        
     <div class="project-list">
        <a href="back2school.html"><img src="../Images/Archive/back2school-butt.png"></a>
@@ -35,6 +47,8 @@
        <a href="back2school.html"><img src="../Images/Archive/back2school-butt.png"></a>
         
     </div>
+    
+    <script src="../js/hamburger.js"></script>
 
 </body>
 </html>
